@@ -1,4 +1,4 @@
-﻿# Architecture technique StudyPlan V2
+# Architecture technique StudyPlan V2
 
 ## Principes
 
@@ -12,7 +12,7 @@ StudyPlan sépare l’interface React, l’API FastAPI, les domaines métier, la
 - `backend/alembic/` est l’unique emplacement des migrations.
 - `backend/alembic.ini` configure Alembic.
 - `tests/` contient les tests backend, frontend, contrats et parcours complets.
-- `StudyPlan_Dossier_Codex/` conserve les documents et logos originaux.
+- `StudyPlan_References/` conserve les documents et logos originaux.
 
 ## Backend par domaines
 
