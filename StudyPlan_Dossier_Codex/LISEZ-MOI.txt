@@ -1,0 +1,10 @@
+DOSSIER STUDYPLAN V2 — DOCUMENTS À TRANSMETTRE À CODEX
+
+Contenu :
+- 01_StudyPlan_Referentiel_Visuel.docx : logos officiels, palette, typographie et trois références de conception de la page Progression.
+- 02_StudyPlan_Documentation_Technique.docx : orientations d'architecture, responsabilités, données, sécurité, tests et décisions restant à valider.
+- assets/logos_originaux/ : les trois fichiers PNG originaux, copiés sans modification.
+
+IMPORTANT :
+Les captures originales des références Glassplanner, Project Overview et Skills ne sont pas intégrées ici. Le document décrit fidèlement leur rôle dans la conception. Si des captures exactes doivent être jointes, elles devront être ajoutées séparément.
+Les choix techniques encore non confirmés sont explicitement marqués comme tels. Codex ne doit pas les considérer comme validés.

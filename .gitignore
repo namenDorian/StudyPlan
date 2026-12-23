@@ -1,0 +1,30 @@
+﻿# Environnement local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Frontend
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE et système
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.log
+tmp/
+

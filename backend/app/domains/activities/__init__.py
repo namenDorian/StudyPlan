@@ -1,0 +1,1 @@
+﻿"""Domaine StudyPlan activities."""
